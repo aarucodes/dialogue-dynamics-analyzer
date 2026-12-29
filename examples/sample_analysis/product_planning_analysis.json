@@ -1,0 +1,102 @@
+{
+  "overview": {
+    "turn_count": 7,
+    "speaker_count": 3,
+    "duration_seconds": 59.0,
+    "word_count": 102,
+    "words_per_minute": 103.7
+  },
+  "participation": {
+    "speakers": [
+      {
+        "speaker": "Maya",
+        "turns": 3,
+        "turn_share_pct": 42.9,
+        "words": 49,
+        "word_share_pct": 48.0
+      },
+      {
+        "speaker": "Leo",
+        "turns": 2,
+        "turn_share_pct": 28.6,
+        "words": 24,
+        "word_share_pct": 23.5
+      },
+      {
+        "speaker": "Priya",
+        "turns": 2,
+        "turn_share_pct": 28.6,
+        "words": 29,
+        "word_share_pct": 28.4
+      }
+    ],
+    "top_speaker_word_share_pct": 48.0,
+    "word_share_concentration_hhi": 0.367
+  },
+  "interaction_signals": {
+    "acknowledgement_turns": 3,
+    "acknowledgement_turn_share_pct": 42.9,
+    "encouragement_turns": 2,
+    "specific_feedback_turns": 3,
+    "question_turns": 2,
+    "action_oriented_turns": 2,
+    "mean_gap_between_turns_seconds": 1.0
+  },
+  "turns": [
+    {
+      "index": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "speaker": "Maya",
+      "text": "We need to decide what makes the first release. I suggest we focus on onboarding and the core dashboard."
+    },
+    {
+      "index": 1,
+      "start_seconds": 9.0,
+      "end_seconds": 15.0,
+      "speaker": "Leo",
+      "text": "Good point. Could you explain why onboarding comes first?"
+    },
+    {
+      "index": 2,
+      "start_seconds": 16.0,
+      "end_seconds": 25.0,
+      "speaker": "Maya",
+      "text": "Specifically, new users currently get stuck before they reach the dashboard. For example, three test users missed the workspace setup step."
+    },
+    {
+      "index": 3,
+      "start_seconds": 26.0,
+      "end_seconds": 32.0,
+      "speaker": "Priya",
+      "text": "That makes sense. I can map the setup flow and share a draft tomorrow."
+    },
+    {
+      "index": 4,
+      "start_seconds": 33.0,
+      "end_seconds": 41.0,
+      "speaker": "Leo",
+      "text": "Nice work identifying the drop-off. I will check the analytics events and confirm the numbers."
+    },
+    {
+      "index": 5,
+      "start_seconds": 42.0,
+      "end_seconds": 50.0,
+      "speaker": "Priya",
+      "text": "I have one concern: the dashboard filters are still confusing. Could we test two alternatives?"
+    },
+    {
+      "index": 6,
+      "start_seconds": 51.0,
+      "end_seconds": 59.0,
+      "speaker": "Maya",
+      "text": "Agreed. Let's compare both versions in the next review."
+    }
+  ],
+  "limitations": [
+    "Text-pattern signals are heuristic indicators, not reliable judgments of intent or communication quality.",
+    "Speaker shares measure transcript words and turns, not influence, effort, or meeting contribution quality.",
+    "Timing gaps may reflect editing, diarization, or transcript-export behavior rather than silence.",
+    "The tool does not infer emotion, personality, competence, or psychological safety."
+  ]
+}

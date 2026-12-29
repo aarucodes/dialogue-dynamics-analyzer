@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:08,000
+Maya: We need to decide what makes the first release. I suggest we focus on onboarding and the core dashboard.
+
+2
+00:00:09,000 --> 00:00:15,000
+Leo: Good point. Could you explain why onboarding comes first?
+
+3
+00:00:16,000 --> 00:00:25,000
+Maya: Specifically, new users currently get stuck before they reach the dashboard. For example, three test users missed the workspace setup step.
+
+4
+00:00:26,000 --> 00:00:32,000
+Priya: That makes sense. I can map the setup flow and share a draft tomorrow.
+
+5
+00:00:33,000 --> 00:00:41,000
+Leo: Nice work identifying the drop-off. I will check the analytics events and confirm the numbers.
+
+6
+00:00:42,000 --> 00:00:50,000
+Priya: I have one concern: the dashboard filters are still confusing. Could we test two alternatives?
+
+7
+00:00:51,000 --> 00:00:59,000
+Maya: Agreed. Let's compare both versions in the next review.

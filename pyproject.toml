@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dialogue-dynamics-analyzer"
+version = "0.1.0"
+description = "Exploratory participation and interaction analytics for meeting transcripts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Aarushi Garg"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+dialogue-dynamics = "dialogue_dynamics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
