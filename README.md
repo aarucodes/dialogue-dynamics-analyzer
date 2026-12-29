@@ -55,6 +55,8 @@ src/dialogue_dynamics/   parser, metrics, report generation, CLI
  tests/                  lightweight tests
 ```
 
+![App Screenshot](examples/example_dashboard.png) 
+
 ## Limitations and responsible use
 
 - Word/turn share is descriptive, not a measure of contribution quality or influence.
